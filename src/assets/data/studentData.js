@@ -1,0 +1,38 @@
+export const students = [
+  {
+    id: 1,
+    name: "Bryant",
+    grade: "X",
+    role: "Shooting Guard",
+    skills: ["Footwork", "Fadeaway", "Mid-Range",],
+    avatar: "https://a.espncdn.com/combiner/i?img=/i/headshots/nba/players/full/110.png",
+    isActive: true,
+  },
+  {
+    id: 2,
+    name: "Jordan",
+    grade: "X",
+    role: "Shooting Guard",
+    skills: ["Scoring", "Defense", "Dunking "],
+    avatar: "https://cdn.nba.com/headshots/nba/latest/1040x760/893.png",
+    isActive: true,
+  },
+  {
+    id: 3,
+    name: "James",
+    grade: "X",
+    role: "Small Forward",
+    skills: ["Playmaking", "Basketball IQ", "Passing"],
+    avatar: "https://cdn.nba.com/headshots/nba/latest/1040x760/2544.png",
+    isActive: true,
+  },
+  {
+    id: 4,
+    name: "Johnson",
+    grade: "X",
+    role: "Point Guard",
+    skills: ["Court Vision", "Passing ", "Ball Handling"],
+    avatar: "https://cdn.nba.com/headshots/nba/latest/1040x760/77142.png",
+    isActive: false,
+  },
+];
